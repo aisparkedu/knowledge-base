@@ -225,7 +225,7 @@
 
 > **雨哥(向前冲) ｜ 推特 @xiangxiang103 · 1.1W 粉**211 工科背景 / 前大厂网络安全专家• 20+ 深度教程,主打 Agent 高复现落地• 优化 OpenClaw 方案,降低本地上手门槛• 精通本地 AI 架构、Docker 及 CDP 协议• 集成 Chrome MCP,让 Agent 稳定接管网页• 打造 YouTube + Obsidian 深度知识流
 
-> **小墨同学 ｜ 推特 @legacyvps · 6.3K 粉 · 公众号 @小墨同学boy**重点院校软工背景 / AI 业务线负责人 / 5 年+ 全栈开发• 程序员出身,验证 10W+ 规模 AI 实战收益• 跑通「内容-转化」全链路,月度稳定增收• 深度接入 X 与独立站,AI 驱动搜索流量决策• 涵盖选题、封面及多平台分发的自动化体系• 专注 AI 工具在真实业务场景下的结果增量
+> **小墨同学 ｜ X [@xiaomovps](https://x.com/xiaomovps) · [个人网站](https://xiaomovps.com)** AI Spark 联合创始人、[Pi 蓝皮书](https://pi.xiaomovps.com)作者。分享 Pi 与 Agent 工作流的一手实操；比起罗列功能，更关心一件事能否跑通、复现，并由读者自己验收。
 
 > **阿蔺 A-Lin ｜ 推特 @alin\_zone · 7.5K 粉 · 公众号 @阿蔺 A-Lin**前营销巨头广告技术专家 / 海外社区投放技术专家• 拆解 Claude Code,单篇教程 30w+ 曝光• 全栈背景,深耕 Agent Skill 与系统定制• MCP 教程获「滴答清单」官方转载• 主打保姆级教学,灌输式上手• 助力万名用户从零搭建个人 AI 工作流
 
